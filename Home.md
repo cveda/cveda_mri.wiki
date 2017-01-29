@@ -38,5 +38,5 @@ Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=D
 | ID | Acquisition centre                   | DICOM tag for PSC1 code         | DICOM tag for series             |
 |----|:-------------------------------------|---------------------------------|----------------------------------|
 | 12 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_        | (0008,103E) _Series Description_ |
-| 15 | [MYSURU](http://csihmh.com/)         | (0040,0280) _Comments on the Performed Procedure Step_(?) | (0008,103E) _Series Description_ |
+| 15 | [MYSURU](http://csihmh.com/)         | **(?)** (0040,0280) _Comments on the Performed Procedure Step_ | (0008,103E) _Series Description_ |
 | 16 | [NIMHANS](http://www.nimhans.ac.in/) | (0010,4000) _Patient Comments_<br/>(0032, 4000) _Study Comments_ (single acquisition after RIS)<br/>(0010,0020) _Patient ID_ (without RIS) | (0008,103E) _Series Description_ |
