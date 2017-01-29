@@ -6,19 +6,20 @@ Acquisition centres send a single imaging dataset per subject. A dataset shall b
 
 ## MRI sequences
 
-Acquisition centres will run the following MRI sequences during a single neuroimaging session:
+Acquisition centres will run the following MRI sequences during a single neuroimaging session. Depending on the acquisition centre, the databank team expect specific sequence names in the (0008,103E) _Series Description_ DICOM tag:
 
-|   | Sequence                                      | Folder name |
-|---|:----------------------------------------------|:------------|
-| 1 | Scout image                                   | —           |
-| 2 | Site specific calibration scans, if necessary | —           |
-| 3 | 3D T1 weighted volume                         | *T1w*       |
-| 4 | Resting state fMRI                            | *rest*      |
-| 5 | B0 mapping, if available                      | *B0_map*    |
-| 6 | DTI                                           | *dwi*       |
-| 7 | DTI - reversed                                | *dwi_rev*   |
-| 8 | 2D fast FLAIR                                 | *FLAIR*     |
-| 9 | 2D T2 weighted                                | *T2w*       |
+|   | Sequence                                      | Folder name | CHANDIGARH             | MYSURU        | NIMHANS                                                       |
+|---|-----------------------------------------------|-------------|------------------------|---------------|---------------------------------------------------------------|
+| 1 | Scout image                                   | —           |                        |               |                                                               |
+| 2 | Site specific calibration scans, if necessary | —           |                        |               |                                                               |
+| 3 | 3D T1 weighted volume                         | `T1w`       | `3DT1 weighted volume` | `T1W_IR_TSE`  | `3D T1 WEIGHTED VOLUME`<br/>`t1_mprage_sag`                   |
+| 4 | Resting state fMRI                            | `rest`      | `Resting state fMRI`   | `FE_EPI 160`  | `act_RESTINGSTATE fMRI`<br/>`bas_Resting STATE fMRI`          |
+| 5 | B0 mapping, if available                      | `B0_map`    | `B0 mapping`           | `B0 mapping`  | `B0MAPPING`<br/>`B 0  MAPPING`<br/>`B 0 _mapping_2mm`         |
+| 6 | DTI                                           | `dwi_rev`   | `DTI`                  | `DTI_high_32` | `DTI_DFC`<br/>`DTI_DFC_MIX`<br/>`DTI _30_DFC`                 |
+| 7 | DTI - reversed                                | `dwi`       | `DTI-reversed`         | `DTI_6`       | `DTI REVERSED_DFC`<br/>`DTI REVERSED_DFC_MIX`<br/>`DTI _6_DFC`|
+| 8 | 2D fast FLAIR                                 | `FLAIR`     | `2D T2 weighted`       | `FLAIR`       | `2D FASTFLAIR`<br/>`2D FLAIR`                                 |
+| 9 | 2D T2 weighted                                | `T2w`       | `2D fast FLAIR`        | `T2W_TSE`     | `2D T2 WEIGHTED`<br/>`2D T2 TSE`                              |
+
 
 DICOM files from the imaging sessions are packed in a ZIP file. The structure of the ZIP file shall be as follows:
 
@@ -33,7 +34,7 @@ DICOM files from the imaging sessions are packed in a ZIP file. The structure of
 
 ## Anoymization
 
-Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=DicomEditor) to anonymize neuroimaging data. Data sent to the databank identify subjects by their _PSC1_ code only. Depending on the acquisition site, the databank team expect the _PSC1_ code in specific DICOM tags, :
+Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=DicomEditor) to anonymize neuroimaging data. Data sent to the databank identify subjects by their _PSC1_ code only. Depending on the acquisition site, the databank team expect the _PSC1_ code in specific DICOM tags:
 
 | ID | Acquisition centre                   | DICOM tag for PSC1 code                                        |
 |----|:-------------------------------------|----------------------------------------------------------------|
