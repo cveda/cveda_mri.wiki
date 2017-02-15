@@ -36,8 +36,8 @@ DICOM files from the imaging sessions are packed in a ZIP file. The structure of
 
 Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=DicomEditor) to anonymize neuroimaging data. Data sent to the databank identify subjects by their _PSC1_ code only. Depending on the acquisition site, the databank team expect the _PSC1_ code in specific DICOM tags:
 
-| ID | Acquisition centre                   | DICOM tag for PSC1 code                                        |
-|----|:-------------------------------------|----------------------------------------------------------------|
-| 12 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_                                       |
-| 15 | [MYSURU](http://csihmh.com/)         | **(?)** (0040,0280) _Comments on the Performed Procedure Step_ |
-| 16 | [NIMHANS](http://www.nimhans.ac.in/) | (0010,4000) _Patient Comments_<br/>(0032, 4000) _Study Comments_ (single acquisition after RIS)<br/>(0010,0020) _Patient ID_ (before RIS) |
+| ID | Acquisition centre                   | DICOM tag for PSC1 code                                |
+|----|:-------------------------------------|--------------------------------------------------------|
+| 12 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_                               |
+| 15 | [MYSURU](http://csihmh.com/)         | (0040,0280) _Comments on the Performed Procedure Step_ |
+| 16 | [NIMHANS](http://www.nimhans.ac.in/) | (0010,4000) _Patient Comments_<br>(0032, 4000) _Study Comments_ (single acquisition after RIS)<br>(0010,0020) _Patient ID_ (before RIS) |
