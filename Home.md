@@ -15,8 +15,8 @@ Acquisition centres will run the following MRI sequences during a single neuroim
 | 3 | 3D T1 weighted volume                         | `T1w`       | `3DT1 weighted volume` | `T1W_IR_TSE`  | `3D T1 WEIGHTED VOLUME`<br/>`t1_mprage_sag`                   |
 | 4 | Resting state fMRI                            | `rest`      | `Resting state fMRI`   | `FE_EPI 160`  | `act_RESTINGSTATE fMRI`<br/>`bas_Resting STATE fMRI`          |
 | 5 | B0 mapping, if available                      | `B0_map`    | `B0 mapping`           | `B0 mapping`  | `B0MAPPING`<br/>`B 0  MAPPING`<br/>`B 0 _mapping_2mm`         |
-| 6 | DTI                                           | `dwi_rev`   | `DTI`                  | `DTI_high_32` | `DTI_DFC`<br/>`DTI_DFC_MIX`<br/>`DTI _30_DFC`                 |
-| 7 | DTI - reversed                                | `dwi`       | `DTI-reversed`         | `DTI_6`       | `DTI REVERSED_DFC`<br/>`DTI REVERSED_DFC_MIX`<br/>`DTI _6_DFC`|
+| 6 | DTI                                           | `dwi`       | `DTI`                  | `DTI_high_32` | `DTI_DFC`<br/>`DTI_DFC_MIX`<br/>`DTI _30_DFC`                 |
+| 7 | DTI - reversed                                | `dwi_rev`   | `DTI-reversed`         | `DTI_6`       | `DTI REVERSED_DFC`<br/>`DTI REVERSED_DFC_MIX`<br/>`DTI _6_DFC`|
 | 8 | 2D fast FLAIR                                 | `FLAIR`     | `2D T2 weighted`       | `FLAIR`       | `2D FASTFLAIR`<br/>`2D FLAIR`                                 |
 | 9 | 2D T2 weighted                                | `T2w`       | `2D fast FLAIR`        | `T2W_TSE`     | `2D T2 WEIGHTED`<br/>`2D T2 TSE`                              |
 
@@ -38,6 +38,6 @@ Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=D
 
 | ID | Acquisition centre                   | DICOM tag for PSC1 code                                |
 |----|:-------------------------------------|--------------------------------------------------------|
-| 12 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_                               |
+| 11 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_                               |
 | 15 | [MYSURU](http://jsshospital.in/)     | (0040,0280) _Comments on the Performed Procedure Step_ |
 | 16 | [NIMHANS](http://www.nimhans.ac.in/) | (0010,4000) _Patient Comments_<br>~~(0032, 4000) _Study Comments_~~ (single acquisition after RIS)<br>~~(0010,0020) _Patient ID_~~ (before RIS) |
