@@ -42,4 +42,4 @@ Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=D
 | 13 | [KOLKATA](http://www.nioh.org/rohc(e).html)    |                                                        |
 | 15 | [MYSORE](http://jsshospital.in/)               | (0040,0280) _Comments on the Performed Procedure Step_ |
 | 16 | [NIMHANS](http://www.nimhans.ac.in/) (Siemens) | (0010,4000) _Patient Comments_<br>~~(0032, 4000) _Study Comments_~~ (single acquisition after RIS)<br>~~(0010,0020) _Patient ID_~~ (before RIS) |
-| 16 | [NIMHANS](http://www.nimhans.ac.in/) (Philips) | (0008,1500) _Attending Physician's Name_               |
+| 16 | [NIMHANS](http://www.nimhans.ac.in/) (Philips) | (0032,4000) _Study Comments_                           |
