@@ -8,7 +8,7 @@ Acquisition centres send a single imaging dataset per subject. A dataset shall b
 
 Acquisition centres will run the following MRI sequences during a single neuroimaging session. Depending on the acquisition centre, the databank team expect specific sequence names in the (0008,103E) _Series Description_ DICOM tag:
 
-|   | Sequence                                      | Folder name | CHANDIGARH             | KOLKATA             | MYSORE        | NIMHANS (Siemens)                                             | NIMHANS (Philips)       |
+|   | Sequence                                      | Folder name | PGIMER                 | KOLKATA             | MYSORE        | NIMHANS (Siemens)                                             | NIMHANS (Philips)       |
 |---|-----------------------------------------------|-------------|------------------------|---------------------|---------------|---------------------------------------------------------------|-------------------------|
 | 1 | Scout image                                   | —           |                        |                     |               |                                                               |                         |
 | 2 | Site specific calibration scans, if necessary | —           |                        |                     |               |                                                               |                         |
@@ -38,7 +38,7 @@ Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=D
 
 | ID | Acquisition centre                             | DICOM tag for PSC1 code                                |
 |----|:-----------------------------------------------|--------------------------------------------------------|
-| 11 | [CHANDIGARH](http://pgimer.edu.in/)            | (0010,0020) _Patient ID_                               |
+| 11 | [PGIMER](http://pgimer.edu.in/)                | (0010,0020) _Patient ID_                               |
 | 13 | [KOLKATA](http://www.nioh.org/rohc(e).html)    |                                                        |
 | 15 | [MYSORE](http://jsshospital.in/)               | (0040,0280) _Comments on the Performed Procedure Step_ |
 | 16 | [NIMHANS](http://www.nimhans.ac.in/) (Siemens) | (0010,4000) _Patient Comments_<br>~~(0032, 4000) _Study Comments_~~ (single acquisition after RIS)<br>~~(0010,0020) _Patient ID_~~ (before RIS) |
