@@ -2,7 +2,7 @@ We discuss software infrastructure for acquisition of MRI data in the c-VEDA pro
 
 ## Workflow summary
 
-Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP file containing folders, each folder containing a single sequence in the form of anonymized DICOM files. Detailed instructions for operators are collected in a _Standard Operating Procedure_ (SOP) document.
+Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP file containing folders, each folder containing a single sequence in the form of anonymized DICOM files. Detailed instructions for operators are collected in a [_Standard Operating Procedure_](https://cveda.org/standard-operating-procedures/) (SOP) document.
 
 ## MRI sequences
 
