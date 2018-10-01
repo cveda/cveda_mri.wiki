@@ -17,9 +17,12 @@ Acquisition centres will run the following MRI sequences during a single neuroim
 | 5 | B0 mapping, if available                      | `B0_map`    | `B0 mapping`           |                     | `B0 mapping`  | `B0MAPPING`<br/>`B 0  MAPPING`<br/>`B 0 _mapping_2mm`         | `B0 MAPPING`            |
 | 6 | DTI                                           | `dwi`       | `DTI`                  |                     | `DTI_high_32` | `DTI_DFC`<br/>`DTI_DFC_MIX`<br/>`DTI _30_DFC`                 | `DTI`                   |
 | 7 | DTI - reversed                                | `dwi_rev`   | `DTI-reversed`         |                     | `DTI_6`       | `DTI REVERSED_DFC`<br/>`DTI REVERSED_DFC_MIX`<br/>`DTI _6_DFC`| `DTI REVERSED`          |
+|   | DTI (A>>P phase encoding)<sup>✳</sup>         | `dwi_ap`    |                        |                     |               | `DTI  20 A>>P_DFC_MIX`<br/>`DTI 20 A>>P_DFC`<br/>`DTI 32 A>>P FOLLOW UP_DFC_MIX`<br/>`DTI A>>P_DFC_MIX`<br/>`DTI 32 A>>P FOLLOW UP_DFC`<br/>`DTI  20 A>>P_DFC`|                         |
 | 8 | 2D fast FLAIR                                 | `FLAIR`     | `2D T2 weighted`       |                     | `FLAIR`       | `2D FASTFLAIR`<br/>`2D FLAIR`                                 | `2D FAST FLAIR`         |
 | 9 | 2D T2 weighted                                | `T2w`       | `2D fast FLAIR`        |                     | `T2W_TSE`     | `2D T2 WEIGHTED`<br/>`2D T2 TSE`                              | `2D T2 WEIGHTED`        |
 
+
+✳ MRI sequence added at follow-up 1 in NIMHANS to mitigate the effect of disparate P>>A and A>>P phase encodings at baseline.
 
 DICOM files from the imaging sessions are packed in a ZIP file. The structure of the ZIP file shall be as follows:
 
@@ -29,6 +32,7 @@ DICOM files from the imaging sessions are packed in a ZIP file. The structure of
     ├── B0_map
     ├── dwi
     ├── dwi_rev
+    ├── dwi_ap
     ├── FLAIR
     └── T2w
 
