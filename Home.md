@@ -8,18 +8,18 @@ Acquisition centres send a single imaging dataset per subject. A dataset shall b
 
 Acquisition centres will run the following MRI sequences during a single neuroimaging session. Depending on the acquisition centre, the databank team expect specific sequence names in the (0008,103E) _Series Description_ DICOM tag:
 
-|   | Sequence                                      | Folder name | PGIMER                 | KOLKATA             | MYSORE        | NIMHANS (Siemens)                                             | NIMHANS (Philips)       |
-|---|-----------------------------------------------|-------------|------------------------|---------------------|---------------|---------------------------------------------------------------|-------------------------|
-| 1 | Scout image                                   | —           |                        |                     |               |                                                               |                         |
-| 2 | Site specific calibration scans, if necessary | —           |                        |                     |               |                                                               |                         |
-| 3 | 3D T1 weighted volume                         | `T1w`       | `3DT1 weighted volume` |                     | `T1W_IR_TSE`  | `3D T1 WEIGHTED VOLUME`<br/>`t1_mprage_sag`                   | `3D T1 WEIGHTED VOLUME` |
-| 4 | Resting state fMRI                            | `rest`      | `Resting state fMRI`   |                     | `FE_EPI 160`  | `act_RESTINGSTATE fMRI`<br/>`bas_Resting STATE fMRI`          | `RESTING STATE fMRI`    |
-| 5 | B0 mapping, if available                      | `B0_map`    | `B0 mapping`           |                     | `B0 mapping`  | `B0MAPPING`<br/>`B 0  MAPPING`<br/>`B 0 _mapping_2mm`         | `B0 MAPPING`            |
-| 6 | DTI                                           | `dwi`       | `DTI`                  |                     | `DTI_high_32` | `DTI_DFC`<br/>`DTI_DFC_MIX`<br/>`DTI _30_DFC`                 | `DTI`                   |
-| 7 | DTI - reversed                                | `dwi_rev`   | `DTI-reversed`         |                     | `DTI_6`       | `DTI REVERSED_DFC`<br/>`DTI REVERSED_DFC_MIX`<br/>`DTI _6_DFC`| `DTI REVERSED`          |
-|   | DTI (A>>P phase encoding)<sup>✳</sup>         | `dwi_ap`    |                        |                     |               | `DTI  20 A>>P_DFC_MIX`<br/>`DTI 20 A>>P_DFC`<br/>`DTI 32 A>>P FOLLOW UP_DFC_MIX`<br/>`DTI A>>P_DFC_MIX`<br/>`DTI 32 A>>P FOLLOW UP_DFC`<br/>`DTI  20 A>>P_DFC`|                         |
-| 8 | 2D fast FLAIR                                 | `FLAIR`     | `2D T2 weighted`       |                     | `FLAIR`       | `2D FASTFLAIR`<br/>`2D FLAIR`                                 | `2D FAST FLAIR`         |
-| 9 | 2D T2 weighted                                | `T2w`       | `2D fast FLAIR`        |                     | `T2W_TSE`     | `2D T2 WEIGHTED`<br/>`2D T2 TSE`                              | `2D T2 WEIGHTED`        |
+|   | Sequence                                      | Folder name | PGIMER                 | KOLKATA                             | MYSORE        | NIMHANS (Siemens)                                             | NIMHANS (Philips)       |
+|---|-----------------------------------------------|-------------|------------------------|-------------------------------------|---------------|---------------------------------------------------------------|-------------------------|
+| 1 | Scout image                                   | —           |                        |                                     |               |                                                               |                         |
+| 2 | Site specific calibration scans, if necessary | —           |                        |                                     |               |                                                               |                         |
+| 3 | 3D T1 weighted volume                         | `T1w`       | `3DT1 weighted volume` | `MPRAGE` | `T1W_IR_TSE`             | `3D T1 WEIGHTED VOLUME`<br/>`t1_mprage_sag`                   | `3D T1 WEIGHTED VOLUME` |
+| 4 | Resting state fMRI                            | `rest`      | `Resting state fMRI`   | `ep2d_bold_moco_fmri`               | `FE_EPI 160`  | `act_RESTINGSTATE fMRI`<br/>`bas_Resting STATE fMRI`          | `RESTING STATE fMRI`    |
+| 5 | B0 mapping, if available                      | `B0_map`    | `B0 mapping`           | `gre_field_mapping`                 | `B0 mapping`  | `B0MAPPING`<br/>`B 0  MAPPING`<br/>`B 0 _mapping_2mm`         | `B0 MAPPING`            |
+| 6 | DTI                                           | `dwi`       | `DTI`                  | `ep2d_diff_mddw_30_P>>A_p2_DFC_MIX` | `DTI_high_32` | `DTI_DFC`<br/>`DTI_DFC_MIX`<br/>`DTI _30_DFC`                 | `DTI`                   |
+| 7 | DTI - reversed                                | `dwi_rev`   | `DTI-reversed`         | `ep2d_diff_mddw_6_rev_A>>P_p2`      | `DTI_6`       | `DTI REVERSED_DFC`<br/>`DTI REVERSED_DFC_MIX`<br/>`DTI _6_DFC`| `DTI REVERSED`          |
+|   | DTI (A>>P phase encoding)<sup>✳</sup>         | `dwi_ap`    |                        |                                     |               | `DTI  20 A>>P_DFC_MIX`<br/>`DTI 20 A>>P_DFC`<br/>`DTI 32 A>>P FOLLOW UP_DFC_MIX`<br/>`DTI A>>P_DFC_MIX`<br/>`DTI 32 A>>P FOLLOW UP_DFC`<br/>`DTI  20 A>>P_DFC`|                         |
+| 8 | 2D fast FLAIR                                 | `FLAIR`     | `2D T2 weighted`       | `t2_tse_tra_p2`                     | `FLAIR`       | `2D FASTFLAIR`<br/>`2D FLAIR`                                 | `2D FAST FLAIR`         |
+| 9 | 2D T2 weighted                                | `T2w`       | `2D fast FLAIR`        | `t2_tirm_tra_dark-fluid_fast_p2`    | `T2W_TSE`     | `2D T2 WEIGHTED`<br/>`2D T2 TSE`                              | `2D T2 WEIGHTED`        |
 
 
 ✳ MRI sequence added at follow-up 1 in NIMHANS to mitigate the effect of disparate P>>A and A>>P phase encodings at baseline.
